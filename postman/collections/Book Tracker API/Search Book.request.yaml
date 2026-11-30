@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/books?search=laskar"
+method: GET
+queryParams:
+  search: laskar
+order: 6000

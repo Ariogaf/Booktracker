@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/books?status=reading&sort=rating&order=desc"
+method: GET
+queryParams:
+  status: reading
+  sort: rating
+  order: desc
+order: 7000

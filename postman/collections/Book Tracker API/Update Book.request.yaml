@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/books/{{bookId}}"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "currentPage": 529,
+      "status": "finished",
+      "rating": 5
+    }
+order: 4000

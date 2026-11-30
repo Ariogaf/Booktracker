@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/books"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Laskar Pelangi",
+      "author": "Andrea Hirata",
+      "genre": "fiction",
+      "totalPages": 529,
+      "currentPage": 100,
+      "status": "reading",
+      "rating": 5,
+      "notes": "Bagus banget"
+    }
+order: 1000

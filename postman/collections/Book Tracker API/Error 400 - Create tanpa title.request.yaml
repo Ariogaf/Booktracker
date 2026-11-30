@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/books"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "author": "Tanpa Judul"
+    }
+order: 10000
